@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07152f">
+  <meta name="description" content="Box Mystery: abre cajas, descubre objetos y mejora tu colección.">
+  <title>Box Mystery — Descarga oficial</title>
+  <style>
+    :root {
+      --bg: #07101f;
+      --panel: rgba(15, 32, 61, .82);
+      --blue: #168cff;
+      --cyan: #53d9ff;
+      --text: #f4f8ff;
+      --muted: #a9bad5;
+      --line: rgba(132, 190, 255, .18);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--text);
+      background:
+        radial-gradient(ellipse at 50% -10%, rgba(0, 128, 255, .35), transparent 48%),
+        radial-gradient(circle at 85% 45%, rgba(0, 75, 190, .16), transparent 32%),
+        var(--bg);
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    a { color: inherit; }
+    .wrap { width: min(1050px, calc(100% - 32px)); margin: auto; }
+    header {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 22px 0; border-bottom: 1px solid var(--line);
+    }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 850; letter-spacing: .2px; }
+    .brand-mark {
+      width: 42px; height: 42px; border-radius: 13px;
+      display: grid; place-items: center; font-size: 23px;
+      background: linear-gradient(145deg, #168cff, #061e65);
+      box-shadow: 0 0 24px rgba(22,140,255,.35);
+    }
+    .tag { color: var(--cyan); font-size: 12px; font-weight: 800; letter-spacing: 1.5px; }
+    .hero { text-align: center; padding: 64px 0 48px; }
+    .icon {
+      width: 142px; height: 142px; margin: 0 auto 24px; border-radius: 30px;
+      display: grid; place-items: center; font-size: 76px;
+      background: linear-gradient(145deg, #0b8fff, #06145a 75%);
+      border: 1px solid rgba(255,255,255,.18);
+      box-shadow: 0 0 55px rgba(0,132,255,.34), inset 0 0 25px rgba(255,255,255,.08);
+    }
+    h1 { margin: 0; font-size: clamp(38px, 8vw, 68px); line-height: 1.04; letter-spacing: -2px; }
+    .subtitle { max-width: 620px; margin: 18px auto 28px; color: var(--muted); font-size: 17px; line-height: 1.65; }
+    .download {
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+      min-height: 58px; padding: 0 28px; border-radius: 16px; text-decoration: none;
+      color: white; font-weight: 850; font-size: 16px;
+      background: linear-gradient(100deg, #087cff, #13b9ef);
+      box-shadow: 0 12px 35px rgba(0,130,255,.28);
+      transition: transform .18s ease, filter .18s ease;
+    }
+    .download:hover { transform: translateY(-2px); filter: brightness(1.1); }
+    .small-note { color: #8fa5c5; font-size: 12px; margin-top: 13px; }
+    .section-title { text-align: center; font-size: 25px; margin: 20px 0 22px; }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; padding-bottom: 54px; }
+    .card {
+      background: var(--panel); border: 1px solid var(--line); border-radius: 20px;
+      padding: 22px; backdrop-filter: blur(8px);
+    }
+    .card .emoji { font-size: 27px; }
+    .card h3 { margin: 12px 0 7px; font-size: 17px; }
+    .card p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.6; }
+    .info {
+      max-width: 760px; margin: 0 auto 54px; padding: 22px;
+      border: 1px solid var(--line); border-radius: 18px;
+      background: rgba(9, 25, 50, .7); color: var(--muted); font-size: 13px; line-height: 1.65;
+    }
+    .info strong { color: var(--text); }
+    footer { border-top: 1px solid var(--line); padding: 24px 0 34px; text-align: center; color: #7f93b1; font-size: 12px; }
+    @media (max-width: 680px) {
+      .hero { padding: 48px 0 38px; }
+      .grid { grid-template-columns: 1fr; }
+      header { gap: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <div class="brand"><div class="brand-mark">📦</div><span>BOX MYSTERY</span></div>
+    <span class="tag">PÁGINA OFICIAL</span>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <!-- Puedes cambiar este emoji por tu icono cuando subas icon.png -->
+      <div class="icon" aria-label="Caja de Box Mystery">📦</div>
+      <div class="tag">UN MUNDO DE SORPRESAS</div>
+      <h1>Box Mystery</h1>
+      <p class="subtitle">
+        Abre cajas, descubre objetos y construye tu colección.
+        ¿Qué sorpresa te tocará en la próxima apertura?
+      </p>
+
+      <!-- IMPORTANTE: sube el APK con este nombre exacto o cambia el nombre del enlace -->
+      <a class="download" href="Box-Mystery.apk" download>
+        <span aria-hidden="true">⬇</span> DESCARGAR APK
+      </a>
+      <div class="small-note">Android · Versión 2.4 · Descarga gratuita</div>
+    </section>
+
+    <h2 class="section-title">¿Qué encontrarás?</h2>
+    <section class="grid">
+      <article class="card">
+        <div class="emoji">🎁</div>
+        <h3>Abre cajas</h3>
+        <p>Prueba tu suerte y descubre qué objetos aparecen.</p>
+      </article>
+      <article class="card">
+        <div class="emoji">🗃️</div>
+        <h3>Completa tu colección</h3>
+        <p>Revisa tu inventario y descubre los objetos que todavía te faltan.</p>
+      </article>
+      <article class="card">
+        <div class="emoji">✨</div>
+        <h3>Mejora tu progreso</h3>
+        <p>Avanza, consigue recompensas y explora las funciones del juego.</p>
+      </article>
+    </section>
+
+    <section class="info">
+      <strong>Antes de instalar:</strong> descarga el APK únicamente desde esta página
+      y comprueba que el nombre y la versión coincidan con los anunciados.
+      Android puede mostrar una advertencia al instalar aplicaciones descargadas
+      desde el navegador. No continúes si el archivo no es el que esperabas.
+      <br><br>
+      <strong>Nota:</strong> esta página es una presentación y un enlace de descarga.
+      La disponibilidad de funciones sin conexión depende de la versión instalada del juego.
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Box Mystery · Proyecto independiente
+  </footer>
+</body>
+</html>
